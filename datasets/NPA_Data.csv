@@ -1,0 +1,11 @@
+﻿Bank_Group,Year,Gross_NPA_Ratio,Net_NPA_Ratio,Source
+PSBs,2023-24,3.5,0.8,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.9, p.60"
+PSBs,2024-25,2.6,0.5,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.9, p.60"
+PVBs,2023-24,1.9,0.5,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.9, p.60"
+PVBs,2024-25,1.8,0.5,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.9, p.60"
+FBs,2023-24,1.2,0.1,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.9, p.60"
+FBs,2024-25,0.9,0.1,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.9, p.60"
+SFBs,2023-24,2.4,0.8,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.9, p.60"
+SFBs,2024-25,3.6,1.4,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.9, p.60"
+SCBs,2023-24,2.7,0.6,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.9, p.60"
+SCBs,2024-25,2.2,0.5,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.9, p.60"

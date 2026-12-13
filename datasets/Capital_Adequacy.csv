@@ -1,0 +1,11 @@
+﻿Bank_Group,Year,Capital_Funds_INR_Crore,Tier1_Capital_INR_Crore,Tier2_Capital_INR_Crore,Risk_Weighted_Assets_INR_Crore,CRAR_Percent,Tier1_Capital_Ratio_Percent,Tier2_Capital_Ratio_Percent,Source
+PSBs,2023-24,1174245,994510,179735,7559396,15.5,13.2,2.4,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.5"
+PSBs,2024-25,1355864,1166550,189314,8423011,16.1,13.8,2.2,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.5"
+PVBs,2023-24,1283455,1155051,128404,7214513,17.8,16,1.8,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.5"
+PVBs,2024-25,1464071,1342472,121599,8003960,18.3,16.8,1.5,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.5"
+FBs,2023-24,270646,243842,26804,1418639,19.1,17.2,1.9,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.5"
+FBs,2024-25,311060,282833,28227,1657665,18.8,17.1,1.7,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.5"
+SFBs,2023-24,41603,37330,4273,192331,21.6,19.4,2.2,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.5"
+SFBs,2024-25,47390,41475,5915,220390,21.5,18.8,2.7,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.5"
+SCBs,2023-24,2769949,2430733,339216,16384879,16.9,14.8,2.1,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.5"
+SCBs,2024-25,3178386,2833330,345056,18305026,17.4,15.5,1.9,"RBI Report on Trend and Progress of Banking in India 2024-25, Table IV.5"
