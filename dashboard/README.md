@@ -4,9 +4,7 @@
 Indian Banking Sector Performance Analysis
 
 ## Live Dashboard
-
-https://charts.mongodb.com/charts-project-0-gsnampc/dashboards/1000b931-c383-4e3b-883f-e7951ef0bf54
-
+https://charts.mongodb.com/charts-project-0-gsnampc/public/dashboards/1000b931-c383-4e3b-883f-e7951ef0bf54
 ## Executive KPIs: FY 2024-25
 
 | Indicator | Value |
