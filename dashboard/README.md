@@ -3,8 +3,16 @@
 ## Project
 Indian Banking Sector Performance Analysis
 
-## Live Dashboard
-https://charts.mongodb.com/charts-project-0-gsnampc/public/dashboards/1000b931-c383-4e3b-883f-e7951ef0bf54
+## Live Interactive MongoDB Dashboard
+
+[Click here to access the live RBI Banking Dashboard](https://charts.mongodb.com/charts-project-0-gsnampc/public/dashboards/1000b931-c383-4e3b-883f-e7951ef0bf54)
+
+The dashboard provides interactive analysis of credit performance, asset quality, profitability, funding efficiency and capital adequacy.
+
+Data Source: Reserve Bank of India (RBI)
+
+Platform: MongoDB Atlas Charts
+
 ## Executive KPIs: FY 2024-25
 
 | Indicator | Value |
